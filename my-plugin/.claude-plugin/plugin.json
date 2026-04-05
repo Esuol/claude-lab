@@ -1,0 +1,8 @@
+{
+  "name": "project-health",
+  "version": "1.0.0",
+  "description": "一个用于检查项目健康状况的演示插件",
+  "author": {
+    "name": "Berlin"
+  }
+}
