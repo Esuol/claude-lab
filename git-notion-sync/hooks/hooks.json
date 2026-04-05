@@ -1,0 +1,12 @@
+{
+  "hooks": [
+    {
+      "event": "PostToolUse",
+      "matcher": {
+        "tool": "Bash"
+      },
+      "type": "command",
+      "command": "python3 ${CLAUDE_PLUGIN_ROOT}/scripts/sync_logic.py"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "git-notion-sync",
+  "version": "1.0.0",
+  "description": "Automatically syncs Git commit messages to a Notion database.",
+  "author": "berlinen",
+  "capabilities": ["hooks", "commands"]
+}
